@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1428"/>
+      <stop offset="100%" stop-color="#28143c"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#FF7675"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Sparkle/stars for whitening theme -->
+  <g opacity="0.6">
+    <polygon points="200,80 207,100 228,100 212,113 218,133 200,121 182,133 188,113 172,100 193,100" fill="#FFB800" opacity="0.8"/>
+    <polygon points="600,350 605,365 620,365 608,374 613,389 600,381 587,389 592,374 580,365 595,365" fill="#FFB800" opacity="0.5"/>
+    <polygon points="680,100 683,110 694,110 685,116 689,127 680,121 671,127 675,116 666,110 677,110" fill="#FFB800" opacity="0.4"/>
+  </g>
+  <!-- Big smile / teeth illustration -->
+  <g transform="translate(400, 235)">
+    <!-- Lips -->
+    <path d="M-180 -20 Q-90 -50 0 -55 Q90 -50 180 -20 Q90 20 0 25 Q-90 20 -180 -20Z" fill="#e07060" opacity="0.85"/>
+    <!-- Teeth row -->
+    <clipPath id="mouthClip">
+      <path d="M-160 -18 Q0 -50 160 -18 Q160 18 0 22 Q-160 18 -160 -18Z"/>
+    </clipPath>
+    <g clip-path="url(#mouthClip)">
+      <rect x="-155" y="-40" width="42" height="55" rx="6" fill="white" opacity="0.95"/>
+      <rect x="-108" y="-44" width="46" height="60" rx="7" fill="white" opacity="0.98"/>
+      <rect x="-57" y="-46" width="46" height="62" rx="7" fill="white"/>
+      <rect x="-6" y="-46" width="46" height="62" rx="7" fill="white"/>
+      <rect x="45" y="-44" width="46" height="60" rx="7" fill="white" opacity="0.98"/>
+      <rect x="96" y="-40" width="42" height="55" rx="6" fill="white" opacity="0.95"/>
+      <!-- Shine lines -->
+      <line x1="-130" y1="-38" x2="-130" y2="-10" stroke="url(#ac)" stroke-width="2" opacity="0.4"/>
+      <line x1="-80" y1="-42" x2="-80" y2="-10" stroke="url(#ac)" stroke-width="2" opacity="0.4"/>
+      <line x1="-28" y1="-44" x2="-28" y2="-10" stroke="url(#ac)" stroke-width="2" opacity="0.4"/>
+      <line x1="23" y1="-44" x2="23" y2="-10" stroke="url(#ac)" stroke-width="2" opacity="0.4"/>
+      <line x1="72" y1="-42" x2="72" y2="-10" stroke="url(#ac)" stroke-width="2" opacity="0.4"/>
+    </g>
+    <!-- Glow -->
+    <ellipse cx="0" cy="-10" rx="170" ry="50" fill="#FFB800" opacity="0.06"/>
+  </g>
+  <!-- UV lamp illustration -->
+  <g transform="translate(400, 90)">
+    <rect x="-15" y="-30" width="30" height="50" rx="5" fill="#6C5CE7" opacity="0.7"/>
+    <ellipse cx="0" cy="20" rx="40" ry="12" fill="#a8a0ff" opacity="0.3"/>
+    <line x1="-30" y1="28" x2="30" y2="28" stroke="#a8a0ff" stroke-width="2" opacity="0.5"/>
+  </g>
+  <rect x="60" y="380" width="280" height="8" rx="4" fill="white" opacity="0.6"/>
+  <rect x="60" y="398" width="200" height="6" rx="3" fill="white" opacity="0.3"/>
+  <rect x="60" y="50" width="130" height="32" rx="16" fill="url(#ac)" opacity="0.9"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1e10"/><stop offset="100%" stop-color="#1a2e1c"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00C851"/><stop offset="100%" stop-color="#00D9FF"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <!-- Orthodontics / braces theme -->
+  <g transform="translate(300,300)">
+    <!-- Teeth row -->
+    <rect x="-185" y="-40" width="48" height="70" rx="8" fill="white" opacity="0.9"/>
+    <rect x="-132" y="-46" width="52" height="76" rx="9" fill="white" opacity="0.95"/>
+    <rect x="-75" y="-50" width="52" height="80" rx="10" fill="white"/>
+    <rect x="-18" y="-50" width="52" height="80" rx="10" fill="white"/>
+    <rect x="39" y="-46" width="52" height="76" rx="9" fill="white" opacity="0.95"/>
+    <rect x="96" y="-40" width="48" height="70" rx="8" fill="white" opacity="0.9"/>
+    <!-- Wire -->
+    <line x1="-185" y1="-15" x2="148" y2="-15" stroke="#c0c8d8" stroke-width="4" opacity="0.9"/>
+    <!-- Brackets -->
+    <g fill="#a0b0c8" opacity="0.95">
+      <rect x="-172" y="-22" width="22" height="14" rx="2"/>
+      <rect x="-119" y="-22" width="22" height="14" rx="2"/>
+      <rect x="-62" y="-22" width="22" height="14" rx="2"/>
+      <rect x="-5" y="-22" width="22" height="14" rx="2"/>
+      <rect x="52" y="-22" width="22" height="14" rx="2"/>
+      <rect x="109" y="-22" width="22" height="14" rx="2"/>
+    </g>
+    <!-- Bracket wings detail -->
+    <g fill="#8898b0" opacity="0.8">
+      <rect x="-175" y="-25" width="28" height="4" rx="2"/>
+      <rect x="-175" y="-9" width="28" height="4" rx="2"/>
+      <rect x="-122" y="-25" width="28" height="4" rx="2"/>
+      <rect x="-122" y="-9" width="28" height="4" rx="2"/>
+      <rect x="-65" y="-25" width="28" height="4" rx="2"/>
+      <rect x="-65" y="-9" width="28" height="4" rx="2"/>
+      <rect x="-8" y="-25" width="28" height="4" rx="2"/>
+      <rect x="-8" y="-9" width="28" height="4" rx="2"/>
+      <rect x="49" y="-25" width="28" height="4" rx="2"/>
+      <rect x="49" y="-9" width="28" height="4" rx="2"/>
+      <rect x="106" y="-25" width="28" height="4" rx="2"/>
+      <rect x="106" y="-9" width="28" height="4" rx="2"/>
+    </g>
+    <!-- Glow -->
+    <circle cx="0" cy="0" r="230" fill="url(#ac)" opacity="0.04"/>
+  </g>
+  <rect x="20" y="540" width="140" height="40" rx="20" fill="url(#ac)" opacity="0.85"/>
+</svg>

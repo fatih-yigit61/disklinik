@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1e0f"/>
+      <stop offset="100%" stop-color="#1a2e1a"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C851"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Child friendly shapes -->
+  <circle cx="650" cy="100" r="60" fill="#FFC312" opacity="0.12"/>
+  <circle cx="150" cy="350" r="80" fill="#00D9FF" opacity="0.07"/>
+  <!-- Tooth with face - child theme -->
+  <g transform="translate(400, 220) scale(1.3)">
+    <path d="M0 -100 C-12 -118 -46 -118 -54 -92 C-66 -62 -58 -25 -54 8 C-48 46 -47 92 -28 92 C-11 92 -11 65 0 65 C11 65 11 92 28 92 C47 92 48 46 54 8 C58 -25 66 -62 54 -92 C46 -118 12 -118 0 -100Z" fill="white" opacity="0.9"/>
+    <!-- Face on tooth -->
+    <circle cx="-18" cy="-55" r="8" fill="#2d1a0e" opacity="0.7"/>
+    <circle cx="18" cy="-55" r="8" fill="#2d1a0e" opacity="0.7"/>
+    <path d="M-18 -28 Q0 -15 18 -28" fill="none" stroke="#e07060" stroke-width="4" stroke-linecap="round"/>
+    <!-- Cheeks -->
+    <circle cx="-28" cy="-25" r="10" fill="#ff9a9a" opacity="0.5"/>
+    <circle cx="28" cy="-25" r="10" fill="#ff9a9a" opacity="0.5"/>
+    <!-- Shine -->
+    <ellipse cx="-15" cy="-75" rx="10" ry="6" fill="url(#ac)" opacity="0.4" transform="rotate(-30)"/>
+  </g>
+  <!-- Toothbrush -->
+  <g transform="translate(180, 220) rotate(-30)">
+    <rect x="-8" y="-80" width="16" height="140" rx="8" fill="#6C5CE7" opacity="0.8"/>
+    <rect x="-14" y="-90" width="28" height="30" rx="4" fill="#a8a0ff" opacity="0.9"/>
+    <!-- Bristles -->
+    <rect x="-10" y="-92" width="4" height="12" rx="2" fill="white" opacity="0.9"/>
+    <rect x="-4" y="-94" width="4" height="14" rx="2" fill="white" opacity="0.9"/>
+    <rect x="2" y="-92" width="4" height="12" rx="2" fill="white" opacity="0.9"/>
+    <rect x="8" y="-90" width="4" height="10" rx="2" fill="white" opacity="0.8"/>
+  </g>
+  <!-- Toothpaste -->
+  <g transform="translate(620, 220)">
+    <rect x="-20" y="-60" width="40" height="100" rx="8" fill="#00C851" opacity="0.7"/>
+    <rect x="-16" y="-64" width="32" height="16" rx="4" fill="#009940" opacity="0.8"/>
+    <ellipse cx="0" cy="-60" rx="20" ry="8" fill="white" opacity="0.3"/>
+    <rect x="-6" y="-20" width="12" height="60" rx="3" fill="white" opacity="0.2"/>
+  </g>
+  <rect x="60" y="380" width="260" height="8" rx="4" fill="white" opacity="0.6"/>
+  <rect x="60" y="398" width="190" height="6" rx="3" fill="white" opacity="0.3"/>
+  <rect x="60" y="50" width="150" height="32" rx="16" fill="url(#ac)" opacity="0.9"/>
+</svg>
